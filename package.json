@@ -1,0 +1,15 @@
+{
+  "name": "linestop",
+  "version": "0.1.0",
+  "description": "Quality control for AI agents: sample their work, measure the defect rate, stop the line when it gets worse",
+  "type": "module",
+  "bin": { "linestop": "cli/linestop.mjs" },
+  "exports": "./lib/index.mjs",
+  "files": ["cli", "lib"],
+  "scripts": { "test": "node --test tests/*.test.mjs" },
+  "engines": { "node": ">=20" },
+  "keywords": ["ai-agents", "quality-control", "spc", "control-chart", "sampling", "human-in-the-loop", "monitoring", "audit", "iso-42001", "llm"],
+  "repository": "github:mustashar-dz/linestop",
+  "author": "Mustashar (https://mustashar.org)",
+  "license": "MIT"
+}
